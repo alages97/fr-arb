@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "funding-rate-arb"
+version = "0.1.0"
+description = "Local scanner for delta-neutral funding-rate opportunities across Variational, Hyperliquid, and Lighter."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "local" }]
+dependencies = []
+
+[project.scripts]
+funding-rate-arb = "funding_rate_arb.cli:main"
+pair-trade-analyzer = "funding_rate_arb.pair_cli:main"
+
+[tool.setuptools.packages.find]
+include = ["funding_rate_arb*"]
